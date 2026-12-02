@@ -1,490 +1,490 @@
 {
- "updated": "2026-12-01 20:16:23 KST",
+ "updated": "2026-12-02 21:21:02 KST",
  "handle": "",
  "counts": {
-  "호재": 0,
-  "악재": 0,
-  "모호": 60,
-  "제외": 0
+  "호재": 14,
+  "악재": 3,
+  "모호": 43,
+  "제외": 1
  },
  "cards": [
   {
    "tone": "모호",
-   "title": "컴투스, ‘도원암귀’ 12월 15일 일본 출시…애니메이션 팬덤 공략",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66155",
+   "title": "KT·SKT 해외 평가 대비 AI 성능 논란",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66272",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "정부, 전기차·핵심부품 국내 생산세액공제 신설",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66273",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "SK온, 국내 ESS 납품 본격화…서진시스템과 계약",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66259",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "마벨, 내년 주문형 반도체 매출 2배 성장 전망",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66238",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "엔키화이트햇 ‘오펜’, 대한민국 SW대상 대통령상 수상",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66156",
+   "title": "유니콘 파두 창업자의 처신 지적",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66191",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "LG엔솔, 日 혼다용 각형 배터리 투자 본격화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66249",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "OCI, SK실트론과 8000억 규모 폴리실리콘 계약",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66240",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "곽동신 한미반도체 회장, 자회사 주식 100억 매수",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66246",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "삼성전자, 휴머노이드 신기술 적용 본격화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66253",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "아마존, 첫 오픈웨이트 AI 모델 '에르고' 공개",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66239",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "넥슨 IP 첫 개방작 '일랜시아 모바일' 1일 출격",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66146",
+   "title": "크래프톤, 텐센트 벤치마킹 전략 주목",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66237",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "덕산테코피아, 덕산일렉테라 RCPS 보통주 전환",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66157",
+   "tone": "호재",
+   "title": "젠슨 황 \"中 반도체 우회 수출 및 기밀 유출 없었다\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66226",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "크래프톤, AI에 5270억원 추가 베팅…자체 데이터센터도 구축",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66148",
+   "tone": "호재",
+   "title": "삼성디스플레이, 아이패드 에어 13인치 OLED 단독 공급",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66195",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "MS 깃허브 저장소 접근 재개…악성 패키지 유포 후폭풍 남아",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66143",
+   "tone": "호재",
+   "title": "파미셀, '2026 벤처천억기업' 선정",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66214",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "과기정통부, AI 보안인재 육성 체계 강화",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66147",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "국내 보안주 첫 ETF 나온다...이르면 내년 1월",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66144",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "삼성 파운드리 구매 문건 보니…포토마스크 발주액 25% 급증",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66150",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "센시리온, 디에프로봇에 실내 유해물질 감지용 센서 공급",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66140",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "SK하이닉스, PCIe 6.0 SSD 생산 준비...내년 하반기 양산 전망",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66113",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "HPE 주니퍼 라우터 취약점, 실제 공격에 악용",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66141",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "ISTE, SK하이닉스 용인향 풉 클리너 수주",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66126",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "에버레스트 \"고영테크놀러지 10GB DB 탈취\"...2일 공개 예고",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66130",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66131",
-   "source": "더일렉",
-   "ago": "방금",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "비트코인, 6만달러도 위태롭다…윈터뮤트 “반등 이끌 신규 매수세 없어”",
-   "url": "https://www.blockmedia.co.kr/archives/1172554?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "10분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-   "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-   "source": "Decrypt",
-   "ago": "11분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "BitMine’s $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
-   "url": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
-   "source": "CryptoSlate",
-   "ago": "20분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Oil rebounds as fresh Hormuz attacks offset global supply surplus expectations",
-   "url": "https://www.investing.com/news/commodities-news/oil-stabilizes-after-20-november-slide-as-supply-surplus-concerns-mount-5057131",
-   "source": "Investing 원자재",
-   "ago": "34분 전",
-   "group": "metal"
-  },
-  {
-   "tone": "모호",
-   "title": "과기 출연연, '국가 R&D 성과 확산 및 사업화 지원' 조인철 의원에 입법 감사패 전달",
-   "url": "https://www.etnews.com/20261201000452",
-   "source": "전자신문",
-   "ago": "36분 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "“17일 연속 1달러 실패” XRP, 역대 최악의 11월 보냈는데⋯10억개 락업 해제",
-   "url": "https://www.blockmedia.co.kr/archives/1172684?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "39분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Exclusive-Russian cargo ship possibly sank off Egypt’s coast, three sources say",
-   "url": "https://www.investing.com/news/commodities-news/exclusiverussian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-5056618",
-   "source": "Investing 원자재",
-   "ago": "40분 전",
-   "group": "metal"
-  },
-  {
-   "tone": "모호",
-   "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-   "url": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+   "tone": "악재",
+   "title": "러시아 최대 증권사, 가상자산 거래 첫날 50건 그쳐",
+   "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
    "source": "CoinDesk",
-   "ago": "44분 전",
+   "ago": "6분 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "시진핑·김정은, 베이징서 6개월 만에 회담…北 최고지도자 44년 만에 국빈 방중",
-   "url": "https://www.etnews.com/20261201000451",
+   "title": "비트코인 선물 프리미엄 24달러…차입 비용 상승",
+   "url": "https://cryptoslate.com/bitcoin-futures-offered-a-24-premium-per-coin-borrowing-could-cost-156/",
+   "source": "CryptoSlate",
+   "ago": "15분 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "악재",
+   "title": "FBI, 유럽 VC 위장 가상자산 사기 주의보 발령",
+   "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+   "source": "Decrypt",
+   "ago": "19분 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "하나금융, 차기 하나은행장에 강성묵 부회장 추천",
+   "url": "https://www.etnews.com/20261202000529",
    "source": "전자신문",
+   "ago": "25분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "모닝 비드: 오마하에 대한 오마주",
+   "url": "https://www.investing.com/news/commodities-news/morning-bid-homage-to-omaha-5061123",
+   "source": "Investing 원자재",
+   "ago": "26분 전",
+   "group": "metal"
+  },
+  {
+   "tone": "악재",
+   "title": "비트코인 현물 ETF, 10일 연속 자금 순유출",
+   "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+   "source": "CoinDesk",
+   "ago": "30분 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "호재",
+   "title": "금 가격 상승, 미 고용보고서 발표 주목",
+   "url": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
+   "source": "Investing 원자재",
+   "ago": "41분 전",
+   "group": "metal"
+  },
+  {
+   "tone": "호재",
+   "title": "월가 헤지펀드, 비트코인 숏 포지션 88% 청산",
+   "url": "https://www.blockmedia.co.kr/archives/1173143?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "45분 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "젠슨 황 성명서 통해 엔비디아 AI 전략 공개",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant",
+   "source": "Tom's Hardware",
    "ago": "46분 전",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "장동혁 불참한 국힘 의총…친한계 “징계 의혹 밝혀야”",
-   "url": "https://www.etnews.com/20261201000450",
-   "source": "전자신문",
-   "ago": "49분 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-   "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ago": "50분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "European gas eases on recovering flows; global supply offset cold forecasts",
-   "url": "https://www.investing.com/news/commodities-news/european-gas-eases-on-recovering-flows-global-supply-offset-cold-forecasts-5057610",
+   "tone": "호재",
+   "title": "걸프만 선박 공격 증가로 국제유가 상승세 지속",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
    "source": "Investing 원자재",
    "ago": "51분 전",
    "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "완성차5사 11월 판매량, 작년보다 1%↓…기아 9개월 연속 성장",
-   "url": "https://www.etnews.com/20261201000449",
-   "source": "전자신문",
-   "ago": "54분 전",
+   "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+   "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+   "source": "CoinDesk",
+   "ago": "53분 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "Gift Razer's Wolverine V3 Pro wireless controller for less than half price",
+   "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/gift-razers-wolverine-v3-pro-wireless-controller-for-less-than-half-price-woots-unbelievable-usd87-deal-strikes-56-percent-off-msrp",
+   "source": "Tom's Hardware",
+   "ago": "55분 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "포스코홀딩스, 2500억원 규모 자사주 취득 결정…“주주환원 제고”",
-   "url": "https://www.etnews.com/20261201000448",
+   "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ago": "1시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "이재명 대통령, 이태현 KBS 사장 임명…국민추천위 임명 첫 사례",
+   "url": "https://www.etnews.com/20261202000528",
    "source": "전자신문",
    "ago": "1시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "Oil rises as Mideast disruptions counter supply glut concern",
-   "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254",
+   "title": "Oil rises as tanker attacks threaten to disrupt Gulf crude exports",
+   "url": "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172",
    "source": "Investing 원자재",
    "ago": "1시간 전",
    "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "국회, 디지털자산법 공청회 돌입…‘거래소 대주주 지분 제한’ 놓고 진통 예상",
-   "url": "https://www.blockmedia.co.kr/archives/1172697?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "1시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero’s new chain",
-   "url": "https://cryptoslate.com/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain/",
+   "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+   "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
    "source": "CryptoSlate",
    "ago": "1시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "덕산일렉테라, 2020억 RCPS 보통주 전환 완료",
-   "url": "https://www.etnews.com/20261201000447",
+   "title": "여야, 825조원 내년 예산안 합의…미래대응기금 자체 변경 한도 20%로",
+   "url": "https://www.etnews.com/20261202000328",
    "source": "전자신문",
    "ago": "1시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "김대중재단, 친청계 집회 'AI 복원 김대중 영상' 사용에 반발",
-   "url": "https://www.etnews.com/20261201000446",
+   "title": "Georgia city manager used ChatGPT to draft a data center ordinance with a zoning district the city reportedly doesn't have",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/georgia-city-manager-had-chatgpt-write-a-data-center-ordinance-the-council-later-rescinded-reword-this-without-sound-ing-like-we-broke-the-law-manager-reportedly-prompted-after-skipping-public-hearing",
+   "source": "Tom's Hardware",
+   "ago": "1시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+   "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+   "source": "Decrypt",
+   "ago": "1시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "하나카드 대표에 오정택 하나은행 부행장",
+   "url": "https://www.etnews.com/20261202000527",
    "source": "전자신문",
    "ago": "1시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
-   "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+   "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
    "source": "The Block",
    "ago": "1시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "[도산아카데미] 윤종록 전 차관, 4일 '데이터 시대 소프트파워' 강연",
-   "url": "https://www.etnews.com/20261201000445",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "데이원컴퍼니 “기업교육 패러다임, AI 업무 혁신 중심으로 전환”",
-   "url": "https://www.etnews.com/20261201000444",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "[퇴근길시황] 코스피 3거래일 연속 상승⋯비트코인 6만달러 탈환에도 ETF 5.5억달러 이탈",
-   "url": "https://www.blockmedia.co.kr/archives/1172699?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "1시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "어도비, 월트디즈니와 전략적 협력…콘텐츠 특화 AI 개발 지원",
-   "url": "https://www.etnews.com/20261201000443",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "李대통령 직속 '민생대전환委' 출범…위원장에 우원식",
-   "url": "https://www.etnews.com/20261201000442",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "李대통령, 신임 법무부 차관에 서정민 서울동부공소청장 임명",
-   "url": "https://www.etnews.com/20261201000441",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-   "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+   "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ago": "1시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
-   "url": "https://www.etnews.com/20261201000440",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "정무위, 3일 디지털자산법 공청회…정부안 등 13개 법안 논의",
-   "url": "https://www.blockmedia.co.kr/archives/1172688?utm_source=general&utm_medium=rss",
+   "title": "비트코인, 큰 상승장 앞두고 ‘숨 고르기’?…전문가 “지금은 팔지 말고 인내할 때”",
+   "url": "https://www.blockmedia.co.kr/archives/1173107?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
    "ago": "1시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "이더파이·카스트 잇단 신뢰 논란…크립토 카드 분석가 “과도한 약속이 마케팅 수단으로”",
-   "url": "https://www.blockmedia.co.kr/archives/1172659?utm_source=general&utm_medium=rss",
+   "title": "QR code stickers on some Xerox UK printers reroute to adult website — firm allegedly let domain registry expire, new owner buys URL to siphon to NSFW site",
+   "url": "https://www.tomshardware.com/peripherals/printers/qr-code-stickers-on-some-xerox-uk-printers-reroute-to-adult-website-firm-allegedly-let-domain-registry-expire-new-owner-buys-url-to-siphon-to-nsfw-site",
+   "source": "Tom's Hardware",
+   "ago": "1시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "New York court adopts Kalshi’s proposal limiting sports prediction markets to users 21 and older",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+   "source": "The Block",
+   "ago": "1시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "우리카드, 6000억 해외 ABS 발행",
+   "url": "https://www.etnews.com/20261202000525",
+   "source": "전자신문",
+   "ago": "1시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "차기 하나은행장에 강성묵 하나금융 부회장 내정…조직 안정·성장 방점",
+   "url": "https://www.etnews.com/20261202000524",
+   "source": "전자신문",
+   "ago": "1시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "국민대 글로벌창업벤처대학원, 베트남 하노이수도대와 글로벌 AI 창업 인재 양성 협력 논의",
+   "url": "https://www.etnews.com/20261202000523",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "한국모빌리티전자계약, '모빌리티365'로 중고차 매입·판매 전자계약부터 온라인 이전까지 한 번에",
+   "url": "https://www.etnews.com/20261202000522",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "이노비즈협회, '2026 이노비즈데이' 개최…유공자 74명 포상",
+   "url": "https://www.etnews.com/20261202000521",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "“잠들지 않는 월가” NYSE 아카, 6일부터 23시간 거래…다음 목표는 ‘주말 거래’",
+   "url": "https://www.blockmedia.co.kr/archives/1173186?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
    "ago": "2시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
-   "url": "https://www.etnews.com/20261201000322",
+   "title": "Play Counter-Strike 1.6 inside AutoCAD with a 24MB plug-in",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/developer-recreates-counter-strike-1-6-in-autocad-24mb-plug-in-lets-gamers-enjoy-dust-2-in-its-full-vector-glory",
+   "source": "Tom's Hardware",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "SKT, CIC 체제 1년 만에 폐지…KT도 직급·조직 손본다",
+   "url": "https://www.etnews.com/20261202000520",
    "source": "전자신문",
    "ago": "2시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "폭죽이 폭탄 됐다…열기구 축제서 불꽃 쏟아져 16명 화상·120명 의료 지원",
-   "url": "https://www.etnews.com/20261201000230",
-   "source": "전자신문",
+   "title": "European gas slides to near one-week lows on recovering Norwegian flows",
+   "url": "https://www.investing.com/news/commodities-news/european-gas-slides-to-near-oneweek-lows-on-recovering-norwegian-flows-5060611",
+   "source": "Investing 원자재",
    "ago": "2시간 전",
-   "group": "semi"
+   "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-   "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
    "ago": "2시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
-   "url": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
+   "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+   "url": "https://cryptoslate.com/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-on-wall-street/",
    "source": "CryptoSlate",
    "ago": "2시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "비트코인 고래들 ‘매도 압력’ 줄었나⋯바이낸스 고래 입금 비중 11개월 만 최저",
-   "url": "https://www.blockmedia.co.kr/archives/1172671?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "2시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Chip Industry Technical Paper Roundup: Dec. 1",
-   "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
-   "source": "Semiconductor Eng.",
+   "title": "임영진 저스템 대표, 벤처창업진흥 유공 산업포장 수훈",
+   "url": "https://www.etnews.com/20261202000518",
+   "source": "전자신문",
    "ago": "2시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "비트코인·이더리움 ETF서 하루 5.5억달러 증발⋯블랙록 ‘역대급 엑소더스’",
-   "url": "https://www.blockmedia.co.kr/archives/1172647?utm_source=general&utm_medium=rss",
+   "title": "중기부, '모두의 창업' 소셜벤처 10팀 시상…'플립' 최우수상",
+   "url": "https://www.etnews.com/20261202000517",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "“우리 얘기 같아, 한국과 상관 없는데도 자부심 느껴”…세계 시청자 울린 '100일의 거짓말'",
+   "url": "https://www.etnews.com/20261202000516",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "“크고, 강하고, 좋은 회사”…삼성전자 '2만원'에 샀다 판 버핏, 얼마나 벌었을까",
+   "url": "https://www.etnews.com/20261202000515",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "장비는 있는데 다룰 사람이 없다…채명신 도의원, 경기도 학교 무대 '방문교육' 해법 모색",
+   "url": "https://www.etnews.com/20261202000514",
+   "source": "전자신문",
+   "ago": "3시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "[퇴근길시황] 코스피 5300선 탈환⋯비트코인 6만달러 턱걸이·ETF 3억달러 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1173198?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
    "ago": "3시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
-   "url": "https://cryptoslate.com/south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach/",
-   "source": "CryptoSlate",
-   "ago": "3시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "AI에 돈 몰리며 ‘찬밥’됐나⋯ 블랙록 “자본 확보 경쟁, 비트코인 가격에 부담”",
-   "url": "https://www.blockmedia.co.kr/archives/1172640?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "3시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
-   "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+   "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+   "url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
    "source": "The Block",
    "ago": "3시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "[마감시황] 코스피, 5200선 안착…4거래일 연속 상승",
-   "url": "https://www.blockmedia.co.kr/archives/1172652?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
+   "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
+   "url": "https://cryptoslate.com/a-12-hour-cosmos-outage-exposes-why-blockchain-recovery-does-not-guarantee-access-to-crypto-funds/",
+   "source": "CryptoSlate",
    "ago": "3시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ago": "3시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+   "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
    "source": "CoinDesk",
-   "ago": "4시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "House Democrats seek broader prediction market ban for top officials",
-   "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
-   "source": "The Block",
-   "ago": "4시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
-   "url": "https://cryptoslate.com/aave-raises-etherfis-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity/",
-   "source": "CryptoSlate",
-   "ago": "4시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
    "ago": "4시간 전",
    "group": "crypto"
   }
