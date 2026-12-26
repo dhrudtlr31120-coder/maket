@@ -1,227 +1,195 @@
 {
- "updated": "2026-12-26 11:05:01 KST",
+ "updated": "2026-12-26 18:31:08 KST",
  "handle": "",
  "counts": {
-  "호재": 24,
+  "호재": 12,
   "악재": 12,
-  "모호": 20,
-  "제외": 16
+  "모호": 24,
+  "제외": 21
  },
  "cards": [
   {
    "tone": "호재",
-   "title": "골드만삭스, 티맵모빌리티 지분 6000억에 인수",
+   "title": "골드만삭스, 티맵모빌리티 6000억원에 인수",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67408",
    "source": "더일렉",
-   "ago": "방금",
+   "ago": "14분 전",
    "group": "semi"
   },
   {
-   "tone": "모호",
-   "title": "일본 최대 전력사, 비트코인 채굴 사업 매각",
-   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-   "source": "CoinDesk",
-   "ago": "2분 전",
-   "group": "crypto"
-  },
-  {
    "tone": "악재",
-   "title": "베니스토큰, 주주와 코인 홀더 이해상충 논란",
-   "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "7분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "네이버클라우드 해킹… 인증키 전체 무효화",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67409",
-   "source": "더일렉",
-   "ago": "23분 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "리플 XRP 308억개 소각 제안… 논란 가중",
-   "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "51분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "AI로 XRP 소각 프로그램 제작 발표",
-   "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "1시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "피치 \"내년 신용시장 안정적… AI가 변수\"",
-   "url": "https://www.etnews.com/20261226000014",
+   "title": "슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 논란",
+   "url": "https://www.etnews.com/20261226000047",
    "source": "전자신문",
    "ago": "1시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "XRP 탈중앙화 전환 대 재산권 침해 논란",
-   "url": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "1시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "외인 매도 지속… 코스피 보유 비중 최저",
-   "url": "https://www.etnews.com/20261226000013",
+   "title": "美 수출통제, 中과 AI 기술 격차 2개월 추가 확대",
+   "url": "https://www.etnews.com/20261226000046",
    "source": "전자신문",
    "ago": "1시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "XRP 308억개 소각, 검증인 투표로 가능",
-   "url": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
+   "title": "엔비디아, 올해 AI 93조원 투입…내년 속도조절 전망",
+   "url": "https://www.etnews.com/20261226000045",
+   "source": "전자신문",
    "ago": "1시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "엑스알피 308억개 소각 파격 제안 나와",
-   "url": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "1시간 전",
-   "group": "crypto"
+   "group": "semi"
   },
   {
    "tone": "악재",
-   "title": "이라크 민병대, 쿠웨이트 미군 기지 공격",
-   "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+   "title": "北 해커, 美 AI 활용해 암호화폐 탈취",
+   "url": "https://www.etnews.com/20261226000043",
+   "source": "전자신문",
+   "ago": "2시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "[칼럼] 피지컬 AI 원년에 부쳐",
+   "url": "https://www.etnews.com/20261224000014",
+   "source": "전자신문",
+   "ago": "3시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "한국, 핵추진 잠수함 건조 착수…美 연료 확보 추진",
+   "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
    "source": "Investing 원자재",
-   "ago": "1시간 전",
+   "ago": "5시간 전",
    "group": "metal"
   },
   {
-   "tone": "호재",
-   "title": "日 제약사 8곳, 사이버 공격 공동 대응",
-   "url": "https://www.etnews.com/20261226000012",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
+   "tone": "악재",
+   "title": "北 해커, AI 동원해 바이낸스 임원 표적 해킹",
+   "url": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "5시간 전",
+   "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "광주, 공공유휴부지 태양광 발전수익 공유",
-   "url": "https://www.etnews.com/20261223000445",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "호재",
-   "title": "호남 반도체 클러스터 내년 첫 삽",
-   "url": "https://www.etnews.com/20261223000012",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "호재",
-   "title": "전북도, 농생명 AI 더해 K-푸드 거점 도약",
-   "url": "https://www.etnews.com/20261224000129",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
+   "tone": "모호",
+   "title": "日 최대 전력사, 비트코인 채굴 사업 매각",
+   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+   "source": "CoinDesk",
+   "ago": "7시간 전",
+   "group": "crypto"
   },
   {
    "tone": "악재",
-   "title": "노로바이러스 감염 환자 7주째 증가세",
-   "url": "https://www.etnews.com/20261226000010",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
+   "title": "베니스토큰, 주주·홀더 간 이해상충 리스크 부각",
+   "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "7시간 전",
+   "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "배민, 퀵커머스 화장품·패션까지 확대",
-   "url": "https://www.etnews.com/20261226000009",
-   "source": "전자신문",
-   "ago": "1시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "모호",
-   "title": "와이스, 올해 수집품 거래 305만 건 기록",
-   "url": "https://www.etnews.com/20261224000213",
-   "source": "전자신문",
-   "ago": "2시간 전",
-   "group": "semi"
-  },
-  {
-   "tone": "호재",
-   "title": "시높시스, 韓 매출 3년 연속 20%대 성장",
-   "url": "https://www.etnews.com/20261217000229",
-   "source": "전자신문",
-   "ago": "2시간 전",
+   "tone": "악재",
+   "title": "네이버클라우드 해킹…전 고객 인증키 무효화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67409",
+   "source": "더일렉",
+   "ago": "7시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "비트코인 5만달러 등락, 바닥 확인 찬반 팽팽",
+   "title": "리플 관리 XRP 308억개 소각 제안…논란 지속",
+   "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "8시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "[속보] AI 기반 XRP 소각 프로그램 개발",
+   "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "8시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "[속보] XRP 탈중앙화 전환과 재산권 침해 논란",
+   "url": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "8시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "[속보] XRP 308억개 소각, 검증인 투표로 가능",
+   "url": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "8시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "호재",
+   "title": "XRP 308억 개 소각 파격 제안 등장",
+   "url": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "8시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "악재",
+   "title": "이란 지원 민병대, 쿠웨이트 미군 기지 공격 주장",
+   "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+   "source": "Investing 원자재",
+   "ago": "8시간 전",
+   "group": "metal"
+  },
+  {
+   "tone": "모호",
+   "title": "비트코인 5만 달러 선 등락… 바닥 확인 논란",
    "url": "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "2시간 전",
+   "ago": "9시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "[속보] 비트코인 5만 달러 회복",
+   "title": "비트코인 5만 달러 선 회복",
    "url": "https://www.blockmedia.co.kr/archives/1183801?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "3시간 전",
+   "ago": "11시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "리플, 250억 달러 규모 토큰 소각 제안",
+   "title": "XRP, 250억 달러 규모 리플 보유량 소각 제안",
    "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
    "source": "CryptoSlate",
-   "ago": "4시간 전",
+   "ago": "11시간 전",
    "group": "crypto"
   },
   {
    "tone": "악재",
-   "title": "라이도 운용사, 보안 침해로 이더리움 검증인 철수",
+   "title": "리도 운영사 런치노드, 보안 침해로 이더리움 검증인 이탈",
    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "4시간 전",
+   "ago": "11시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "핀란드의 암호화폐 세금 자동화 계획의 문제점",
+   "title": "핀란드 가상자산 자동 과세 계획의 문제점",
    "url": "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
    "source": "CryptoSlate",
-   "ago": "5시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "뉴욕 마감: 코인베이스 해킹 소식에 비트코인 하락",
-   "url": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "5시간 전",
+   "ago": "12시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "2026년 주요 암호화폐 뉴스 12선 결산",
+   "title": "2026년 가상자산 12대 뉴스: 약세장부터 바이낸스 해킹까지",
    "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
    "source": "The Block",
-   "ago": "7시간 전",
+   "ago": "14시간 전",
    "group": "crypto"
   },
   {
@@ -229,231 +197,199 @@
    "title": "코인베이스, 크리스마스에 8,500만 달러 해킹 피해",
    "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
    "source": "CryptoSlate",
-   "ago": "7시간 전",
+   "ago": "14시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "주류가 된 비트코인, 혁신성 유지할 수 있을까",
+   "title": "2026년 가장 주목받은 10대 가상자산 프로젝트",
+   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "source": "Decrypt",
+   "ago": "15시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "대중화된 비트코인, 혁신성 유지할 수 있을까",
    "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "8시간 전",
+   "ago": "15시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "비트코인, 양자 노출 27% 절감 가능",
+   "title": "비트코인, 양자 컴퓨터 노출 위협 27% 감소 가능성",
    "url": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
    "source": "CryptoSlate",
-   "ago": "8시간 전",
+   "ago": "15시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "우크라이나 휴전 중 미군 장거리 공격 보고 없어",
+   "title": "미군 \"우크라이나 휴전 중 대규모 장거리 공격 없어\"",
    "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
    "source": "Investing 원자재",
-   "ago": "8시간 전",
+   "ago": "16시간 전",
    "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "비트코인 선구자 에릭 부로헤스의 AI 기업 설립",
+   "title": "비트코인 선구자 에릭 부어히스의 10억 달러 AI 기업 베니스",
    "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
    "source": "CoinDesk",
-   "ago": "9시간 전",
+   "ago": "16시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "백악관 장악한 암호화폐, 의회로 옮겨진 정치적 전투",
+   "title": "가상자산 업계, 백악관 이어 의회로 정치적 투쟁 이동",
    "url": "https://cryptoslate.com/crypto-political-battles-white-house-congress/",
    "source": "CryptoSlate",
-   "ago": "9시간 전",
+   "ago": "16시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "비트코인 5만 달러 돌파 불구 바닥 미확인 경고",
+   "title": "비트코인 5만 달러 도달했으나 바닥 미확정 경고",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "9시간 전",
+   "ago": "17시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "2026년 암호화폐 DAT 시장의 변화와 과제",
+   "title": "2026년 가상자산 DAT: 청산의 해와 비즈니스 모델 변화",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
    "source": "The Block",
-   "ago": "11시간 전",
+   "ago": "18시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "비트코인 5만 달러 회복, 추가 상승 기대감",
+   "title": "비트코인 5만 달러 반등… 5만 6,500달러 목표 부상",
    "url": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
    "source": "CryptoSlate",
-   "ago": "11시간 전",
+   "ago": "18시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "AI와 해킹 시대의 가치저장 수단 정의 업데이트",
+   "title": "AI와 해킹 시대, 가치 저장 수단 정의 재정립 필요",
    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
    "source": "CoinDesk",
-   "ago": "11시간 전",
+   "ago": "18시간 전",
    "group": "crypto"
   },
   {
    "tone": "악재",
-   "title": "코인베이스, 입금 처리 버그로 8천만 달러 이상 해킹 피해",
+   "title": "코인베이스, 입금 오류로 8000만 달러 해킹 피해",
    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
    "source": "CoinDesk",
-   "ago": "11시간 전",
+   "ago": "19시간 전",
    "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "2026년 도지코인 월스트리트 진입과 과제",
+   "tone": "모호",
+   "title": "2026년 도지코인 결산: 월가 인정과 냉대 교차",
    "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
    "source": "Decrypt",
-   "ago": "12시간 전",
+   "ago": "19시간 전",
    "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "맥셀, CD 및 DVD 판매 47% 급증에 환호",
-   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-   "source": "Tom's Hardware",
-   "ago": "12시간 전",
-   "group": "semi"
-  },
-  {
    "tone": "모호",
-   "title": "오늘 가상화폐 시장 주요 동향 요약",
+   "title": "오늘의 암호화폐 시장 주요 뉴스 요약",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "12시간 전",
+   "ago": "19시간 전",
    "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "코인베이스, 크리스마스 해킹 확인… 사용자 자산 안전",
+   "tone": "악재",
+   "title": "코인베이스, 성탄절 취약점 공격 확인… 자산은 안전",
    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "12시간 전",
+   "ago": "19시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "마이클 세일러의 비트코인 보안 전망과 쟁점",
+   "title": "마이클 세일러의 비트코인 보안 예측, 과제 직면",
    "url": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
    "source": "CryptoSlate",
-   "ago": "12시간 전",
+   "ago": "19시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "SEC, 월스트리트와 크립토 간 장벽 허물어",
+   "title": "미국 SEC, 월가와 암호화폐 간 장벽 허문다",
    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
    "source": "CoinDesk",
-   "ago": "13시간 전",
+   "ago": "20시간 전",
    "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "트럼프, 경제적 우려 속 AI 칩 수출 법안 서명 예정",
+   "tone": "악재",
+   "title": "트럼프, 경고에도 AI 칩 수출 규제 법안 서명 예정",
    "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
    "source": "Tom's Hardware",
-   "ago": "13시간 전",
+   "ago": "20시간 전",
    "group": "semi"
   },
   {
    "tone": "호재",
-   "title": "미 규제당국, 스테이블코인 규정 재검토",
+   "title": "미 당국, 사업성에 치명적이던 스테이블코인 규제 재검토",
    "url": "https://cryptoslate.com/branded-stablecoin-hidden-regulatory-cost/",
    "source": "CryptoSlate",
-   "ago": "13시간 전",
+   "ago": "20시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "제재 받은 러시아 스베르방크, 비트코인 거래 도입",
+   "title": "러시아 스베르방크, 전 고객 대상 비트코인 거래 개시",
    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
    "source": "CoinDesk",
-   "ago": "13시간 전",
+   "ago": "20시간 전",
    "group": "crypto"
   },
   {
    "tone": "악재",
-   "title": "세레브라스 세계 최대 AI 칩 마모 속도 빨라 소송 제기",
+   "title": "세레브라스 AI 칩 결함 및 허위 주장에 소송 제기",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
    "source": "Tom's Hardware",
-   "ago": "13시간 전",
+   "ago": "20시간 전",
    "group": "semi"
   },
   {
    "tone": "호재",
-   "title": "AMD CPU, 리눅스 코드 삭제로 성능 향상 예정",
+   "title": "AMD 젠 CPU 시리즈, 리눅스 코드 수정으로 성능 향상",
    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
    "source": "Tom's Hardware",
-   "ago": "14시간 전",
+   "ago": "21시간 전",
    "group": "semi"
   },
   {
    "tone": "호재",
-   "title": "리플, 2027년 3월 목표로 XRP 양자 보안 업그레이드 추진",
+   "title": "리플, XRP 양자 보안 업그레이드 일정 앞당겨",
    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
    "source": "CoinDesk",
-   "ago": "14시간 전",
+   "ago": "21시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "산타 랠리 속 비트코인 2주 만에 5만 달러 터치",
+   "title": "비트코인, 산타 랠리에 2주 만에 5만 달러 돌파",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "16시간 전",
+   "ago": "23시간 전",
    "group": "crypto"
   },
   {
    "tone": "호재",
-   "title": "카르다노, 대규모 업그레이드 앞두고 헌법 개정 투표 요청",
+   "title": "카르다노, 대형 업그레이드 앞두고 헌법 수정 투표",
    "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
    "source": "CoinDesk",
-   "ago": "16시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "크리스마스 이브 비트코인 ETF 2억 8,200만 달러 유입",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ago": "17시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "미국 정부, DeFi의 강력한 경쟁자로 부상",
-   "url": "https://cryptoslate.com/defi-us-government-competition/",
-   "source": "CryptoSlate",
-   "ago": "17시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "중국, 비트코인 채굴기 제조·판매 및 보관 금지 추진",
-   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-   "source": "CoinDesk",
-   "ago": "19시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "크리스마스 거래서 위험 회피 완화로 비트코인 5만 달러 상회",
-   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-   "source": "CoinDesk",
-   "ago": "19시간 전",
+   "ago": "23시간 전",
    "group": "crypto"
   }
  ],
@@ -461,37 +397,40 @@
   {
    "key": "crypto",
    "title": "Crypto Summary",
-   "date": "2026-12-26 11:04",
+   "date": "2026-12-26 18:29",
    "sections": [
     {
-     "h": "비트코인 시장 동향",
+     "h": "비트코인 및 시장 동향",
      "items": [
-      "비트코인 5만 달러 회복 및 추가 상승 기대감",
-      "크리스마스 이브 비트코인 ETF 2억 8,200만 달러 유입",
-      "일본 최대 전력사, 비트코인 채굴 사업 매각",
-      "중국, 비트코인 채굴기 제조 및 보관 금지 추진"
+      "비트코인 5만 달러 선 반등 및 바닥 논란 지속",
+      "러시아 스베르방크, 전 고객 대상 비트코인 거래 개시",
+      "일본 최대 전력사, 비트코인 채굴 사업 매각"
      ]
     },
     {
-     "h": "주요 프로젝트 소식",
+     "h": "리플(XRP) 대규모 소각 논란",
      "items": [
-      "리플(XRP) 308억 개 소각 제안과 논란",
-      "코인베이스 크리스마스 해킹으로 8,000만 달러 피해",
-      "라이도 운용사 보안 침해로 검증인 철수",
-      "카르다노 대규모 업그레이드 앞두고 헌법 개정 투표"
+      "308억 개 규모 XRP 소각 및 탈중앙화 제안 부각",
+      "검증인 투표 추진에 따른 재산권 침해 논란 발생"
      ]
     },
     {
-     "h": "규제 및 거시경제",
+     "h": "보안 위협 및 해킹 피해",
      "items": [
-      "미 규제당국 스테이블코인 규정 재검토 진행",
-      "미국 정부, DeFi의 강력한 경쟁자로 부상",
-      "백악관 이어 의회로 옮겨진 암호화폐 정치적 전투",
-      "제재 받은 러시아 스베르방크, 비트코인 거래 도입"
+      "북한 해커, AI 동원 바이낸스 임원 표적 해킹",
+      "코인베이스, 성탄절 취약점 공격으로 대규모 피해 발생",
+      "리도 운영사 보안 침해로 이더리움 검증인 이탈"
+     ]
+    },
+    {
+     "h": "제도권 규제 및 정책 동향",
+     "items": [
+      "미 SEC, 월가와 가상자산 간 경계 완화 추진",
+      "미 당국, 사업성 고려한 스테이블코인 규제 재검토"
      ]
     }
    ],
-   "oneLine": "비트코인이 5만 달러를 회복하고 ETF 자금이 유입된 가운데, 코인베이스 해킹과 리플 소각 논란이 시장의 주요 이슈로 부각되었습니다.",
+   "oneLine": "비트코인의 5만 달러 선 회복과 규제 완화 움직임 속에서 XRP 소각 이슈와 주요 거래소 해킹 우려가 공존하는 국면임.",
    "sources": [
     "CoinDesk",
     "Cointelegraph",
@@ -504,22 +443,23 @@
   {
    "key": "macro",
    "title": "경제 · 거시",
-   "date": "2026-12-26 11:04",
+   "date": "2026-12-26 18:30",
    "sections": [
     {
-     "h": "중동 지정학적 리스크",
+     "h": "국내 안보 및 방산",
      "items": [
-      "이라크 민병대의 쿠웨이트 미군 기지 공격 발생"
+      "한국, 핵추진 잠수함 건조 착수 및 美 연료 확보 추진"
      ]
     },
     {
-     "h": "우크라이나 전쟁 동향",
+     "h": "글로벌 지정학적 정세",
      "items": [
-      "우크라이나 휴전 중 미군 장거리 공격 보고 부재"
+      "이란 지원 민병대의 쿠웨이트 미군 기지 공격 주장",
+      "우크라이나 휴전 중 대규모 장거리 공격 미발생 확인"
      ]
     }
    ],
-   "oneLine": "중동 지역의 미군 기지 피격과 우크라이나 휴전 상황 등 주요 지정학적 이벤트가 원자재 및 글로벌 거시경제에 미치는 영향 주시 필요.",
+   "oneLine": "국내 핵잠수함 건조 추진과 함께 중동의 긴장감 및 우크라이나 정세 등 지정학적 동향에 주목할 필요가 있음.",
    "sources": [
     "Investing 원자재"
    ]
@@ -527,33 +467,33 @@
   {
    "key": "semi",
    "title": "반도체 · 산업",
-   "date": "2026-12-26 11:04",
+   "date": "2026-12-26 18:31",
    "sections": [
     {
-     "h": "반도체 및 AI",
+     "h": "AI 반도체 및 주요 기업 동향",
      "items": [
-      "호남 반도체 클러스터 내년 첫 삽",
-      "트럼프, AI 칩 수출 법안 서명 예정",
-      "시높시스, 韓 매출 3년 연속 20%대 성장"
+      "엔비디아, 올해 AI 93조원 투입 후 내년 속도 조절 전망",
+      "세레브라스, AI 칩 결함 및 허위 주장에 소송 제기됨",
+      "AMD 젠 CPU, 리눅스 코드 패치로 성능 향상 확인"
      ]
     },
     {
-     "h": "산업 및 기술",
+     "h": "미·중 AI 수출 규제 및 글로벌 안보",
      "items": [
-      "골드만삭스, 티맵모빌리티 지분 6000억에 인수",
-      "네이버클라우드 해킹으로 인증키 전체 무효화",
-      "전북도, 농생명 AI 더해 K-푸드 거점 도약"
+      "트럼프, 우려에도 불구하고 AI 칩 수출 규제 법안 서명 예정",
+      "슈퍼마이크로, 엔비디아 AI 칩 대중 밀반출 통로 논란",
+      "美 수출 통제 여파로 中과의 AI 기술 격차 2개월 추가 확대"
      ]
     },
     {
-     "h": "증시 및 경제",
+     "h": "국내 IT 및 산업 이슈",
      "items": [
-      "외인 매도 지속으로 코스피 보유 비중 최저",
-      "피치, 내년 신용시장 안정적이나 AI를 변수로 지목"
+      "골드만삭스, 티맵모빌리티 6000억원에 인수",
+      "네이버클라우드 해킹 피해로 전 고객 인증키 무효화"
      ]
     }
    ],
-   "oneLine": "호남 반도체 클러스터 착공과 트럼프의 AI 칩 수출 법안 서명으로 관련 산업의 변동성이 확대되는 모습입니다.",
+   "oneLine": "미국의 대중 AI 칩 수출 규제 강화 속에서 주요 반도체 기업들의 투자 조절 및 악재 대응이 이어지는 상황.",
    "sources": [
     "Tom's Hardware",
     "더일렉",
