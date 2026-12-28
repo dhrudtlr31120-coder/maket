@@ -1,211 +1,467 @@
 {
- "updated": "2026-12-28 03:51:44 KST",
+ "updated": "2026-12-28 11:11:49 KST",
  "handle": "",
  "counts": {
-  "호재": 6,
-  "악재": 10,
-  "모호": 18,
-  "제외": 28
+  "호재": 11,
+  "악재": 7,
+  "모호": 42,
+  "제외": 11
  },
  "cards": [
   {
    "tone": "악재",
-   "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 유출",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67414",
+   "title": "웹젠, '뮤 온라인'·'썬 클래식' 해킹 피해 발생",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67430",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
-   "tone": "악재",
-   "title": "토스, 임직원 4507명 정보 유출 뒤늦게 파악",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67411",
+   "tone": "호재",
+   "title": "한화시스템, 육·해·공 잇는 전술통신기술 개발",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67426",
+   "source": "더일렉",
+   "ago": "방금",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "삼성디스플레이, 화질·속도 개선 QD-OLED 공개",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67413",
    "source": "더일렉",
    "ago": "방금",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "2026년 게이밍 시장, AI가 가져올 변화",
-   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-   "source": "Decrypt",
-   "ago": "42분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "2026년 이후 가상자산 안전성에 대한 과제",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "코인베이스 해킹 및 비트코인 산타 랠리 요약",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "43분 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "비트코인 숏 포지션에 5만 625달러 선이 중요했던 이유",
-   "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
-   "source": "CryptoSlate",
-   "ago": "52분 전",
+   "ago": "15분 전",
    "group": "crypto"
   },
   {
    "tone": "악재",
-   "title": "이스라엘, 레바논 동부 대규모 공습으로 지정학적 긴장 고조",
-   "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+   "title": "미 금리 인상 우려·달러 강세에 금값 하락",
+   "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
    "source": "Investing 원자재",
-   "ago": "2시간 전",
+   "ago": "18분 전",
    "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "에이수스, PCIe 슬롯 대신 구리 케이블 적용한 서버 메인보드 공개",
-   "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
-   "source": "Tom's Hardware",
-   "ago": "3시간 전",
+   "title": "GS그룹, AI 산업 결합을 통한 성장 기회 모색",
+   "url": "https://www.etnews.com/20261228000146",
+   "source": "전자신문",
+   "ago": "24분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "태성, JWMT에 유리기판 TGV 에칭기 공급",
+   "url": "https://www.etnews.com/20261228000143",
+   "source": "전자신문",
+   "ago": "25분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "BYD코리아, 천안 서비스센터 개소하며 네트워크 확대",
+   "url": "https://www.etnews.com/20261228000141",
+   "source": "전자신문",
+   "ago": "25분 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "토큰화 금 가격격차 61% 확대... 크리스마스 거래 지속",
-   "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
-   "source": "CryptoSlate",
-   "ago": "3시간 전",
-   "group": "crypto"
+   "title": "카드업계, 위메프 제휴 종료 후 주요 쇼핑몰로 분산",
+   "url": "https://www.etnews.com/20261228000139",
+   "source": "전자신문",
+   "ago": "26분 전",
+   "group": "semi"
   },
   {
    "tone": "호재",
-   "title": "용인 반도체 클러스터에 양자·AI 융합기술 육성 추진",
-   "url": "https://www.etnews.com/20261228000001",
+   "title": "한일네트웍스, 차세대 EPMS '더클라이언트' 총판 계약",
+   "url": "https://www.etnews.com/20261228000138",
    "source": "전자신문",
-   "ago": "3시간 전",
+   "ago": "26분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "농협은행, 6200억 규모 차세대 시스템 성능검증 진입",
+   "url": "https://www.etnews.com/20261228000137",
+   "source": "전자신문",
+   "ago": "27분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "텐센트, 엔플레임과 2028년까지 AI 반도체 공급 추진",
+   "url": "https://www.etnews.com/20261228000136",
+   "source": "전자신문",
+   "ago": "27분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "현대차그룹, 美 IIHS 안전 평가 3년 연속 최다 선정",
+   "url": "https://www.etnews.com/20261228000135",
+   "source": "전자신문",
+   "ago": "28분 전",
+   "group": "semi"
+  },
+  {
+   "tone": "호재",
+   "title": "에쓰오일, AI·자동화 기반 구매 업무 디지털 전환",
+   "url": "https://www.etnews.com/20261228000134",
+   "source": "전자신문",
+   "ago": "28분 전",
    "group": "semi"
   },
   {
    "tone": "악재",
-   "title": "내부자 거래 논란에 예측시장 규제당국 조사 강화",
-   "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-   "source": "Decrypt",
-   "ago": "3시간 전",
-   "group": "crypto"
+   "title": "이란 회담 거부에도 유가 90달러 아래로 하락",
+   "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226",
+   "source": "Investing 원자재",
+   "ago": "46분 전",
+   "group": "metal"
   },
   {
    "tone": "모호",
-   "title": "증시 첫 거래일부터 산타랠리 불확실성에 월가 불안",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "ago": "3시간 전",
-   "group": "macro"
-  },
-  {
-   "tone": "모호",
-   "title": "카르다노 스테이킹 수수료 7% 변경 제안 논란",
-   "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
-   "source": "CryptoSlate",
-   "ago": "4시간 전",
+   "title": "비트코인 49K선 등락 및 반도체 관련주 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1184061?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "1시간 전",
    "group": "crypto"
   },
   {
-   "tone": "모호",
-   "title": "서구권 보호무역 강화 속 개인의 대응 전략 필요성",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "ago": "4시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "엔비디아, AI 모델 기업 전환 및 장기 렌탈 사업 추진",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "tone": "악재",
+   "title": "트럼프, 칩 규제가 대만 침공·3차 대전 유발 경고",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
    "source": "Tom's Hardware",
-   "ago": "4시간 전",
+   "ago": "2시간 전",
    "group": "semi"
   },
   {
    "tone": "모호",
-   "title": "새해맞이 경제 일정... 주간 신규 실업수당 청구 발표",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "ago": "4시간 전",
-   "group": "macro"
+   "title": "공급 감소에도 스테이블코인 전송액 88.5조 달러 돌파",
+   "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+   "source": "CryptoSlate",
+   "ago": "2시간 전",
+   "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "증시 대폭락 우려 대신 투자자가 진짜 걱정해야 할 요소",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
-   "source": "MarketWatch",
-   "ago": "5시간 전",
-   "group": "macro"
+   "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "2시간 전",
+   "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "그레이스케일 비트코인 ETF, 2% 이상 프리미엄 기록",
-   "url": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+   "tone": "모호",
+   "title": "Disconnected your wallet from Pala? Your NFTs could still be at risk",
+   "url": "https://cryptoslate.com/disconnected-your-wallet-from-pala-your-nfts-could-still-be-at-risk/",
+   "source": "CryptoSlate",
+   "ago": "3시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "source": "The Block",
+   "ago": "4시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "ChatGPT arrived after young workers had already lost ground in AI-exposed jobs",
+   "url": "https://cryptoslate.com/chatgpt-arrived-after-young-workers-had-already-lost-ground-in-ai-exposed-jobs/",
+   "source": "CryptoSlate",
+   "ago": "4시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
+   "url": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
    "source": "CryptoSlate",
    "ago": "5시간 전",
    "group": "crypto"
   },
   {
-   "tone": "호재",
-   "title": "SK하이닉스, 8단 HBM4E 조기 양산으로 주도권 강조",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+   "tone": "모호",
+   "title": "삼성전자 개인정보 1600건 유출...반도체 협력사 해킹 여파",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67414",
    "source": "더일렉",
    "ago": "5시간 전",
    "group": "semi"
   },
   {
-   "tone": "악재",
-   "title": "리도, 보안 사고 후 26만 ETH 이동... 보상 차질 우려",
-   "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+   "tone": "모호",
+   "title": "토스, 임직원 4507명 정보 유출…공격 종료 7시간 뒤에야 파악",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67411",
+   "source": "더일렉",
+   "ago": "6시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "How to talk to journalists: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+   "source": "CoinDesk",
+   "ago": "6시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "One OpenAI agent wrote a love letter to check its math and another proposed marriage",
+   "url": "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
    "source": "CryptoSlate",
    "ago": "6시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "각국 정부의 비트코인 채택과 이에 따른 경제적 대가",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "source": "The Block",
+   "ago": "6시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+   "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+   "source": "Tom's Hardware",
+   "ago": "7시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "source": "Decrypt",
+   "ago": "7시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "source": "Cointelegraph",
-   "ago": "6시간 전",
+   "ago": "7시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "비트코인 ETF 보유자가 매도 없이 과세 이익 얻는 법",
-   "url": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
+   "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+   "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+   "source": "Tom's Hardware",
+   "ago": "7시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
+   "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
    "source": "CryptoSlate",
-   "ago": "7시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "토스 해킹 피해 발생... 임직원 개인정보 유출",
-   "url": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "7시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "XRP 강제 소각안 69% 찬성... 수급 개선 기대감",
-   "url": "https://www.blockmedia.co.kr/archives/1184011?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
    "ago": "8시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "바이낸스 \"타인 계정·KYC 정보 매매 시 영구 차단\"",
-   "url": "https://www.blockmedia.co.kr/archives/1184004?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
+   "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+   "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+   "source": "Tom's Hardware",
+   "ago": "8시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+   "source": "Tom's Hardware",
+   "ago": "8시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+   "source": "Investing 원자재",
+   "ago": "9시간 전",
+   "group": "metal"
+  },
+  {
+   "tone": "모호",
+   "title": "Popular torrent site EZTV hijacked with Windows malware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+   "source": "Tom's Hardware",
+   "ago": "9시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+   "source": "Tom's Hardware",
+   "ago": "9시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+   "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+   "source": "Tom's Hardware",
+   "ago": "9시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
+   "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+   "source": "Tom's Hardware",
+   "ago": "10시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+   "source": "Tom's Hardware",
+   "ago": "10시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
+   "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
+   "source": "CryptoSlate",
    "ago": "10시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "내년 디지털자산 거래정보 교환 본격화…과세 투명성 향상",
+   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+   "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+   "source": "Decrypt",
+   "ago": "10시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "월가, 산타랠리 지속 여부에 조기 불안감",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "ago": "10시간 전",
+   "group": "macro"
+  },
+  {
+   "tone": "모호",
+   "title": "카르다노, 7% 스테이킹 마진 제안으로 수수료 변동",
+   "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
+   "source": "CryptoSlate",
+   "ago": "11시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "서구권 자산 규제 강화 속 개인 방어 전략 필요",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ago": "11시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "호재",
+   "title": "엔비디아, AI 모델 및 하드웨어 임대 사업 추진",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "source": "Tom's Hardware",
+   "ago": "11시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "모호",
+   "title": "12월 31일 주간 실업수당 청구건수 발표 예정",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "ago": "12시간 전",
+   "group": "macro"
+  },
+  {
+   "tone": "모호",
+   "title": "증시 대폭락보다 주목해야 할 시장 리스크 요인",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3e9a5c93-75e2-427b-b6df-85b7dc02d536&mod=mw_rss_bulletins",
+   "source": "MarketWatch",
+   "ago": "12시간 전",
+   "group": "macro"
+  },
+  {
+   "tone": "모호",
+   "title": "그레이스케일 비트코인 ETF, 2% 프리미엄 기록 배경",
+   "url": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+   "source": "CryptoSlate",
+   "ago": "12시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "호재",
+   "title": "SK하이닉스, 8단 HBM4E 조기 양산 추진",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+   "source": "더일렉",
+   "ago": "13시간 전",
+   "group": "semi"
+  },
+  {
+   "tone": "악재",
+   "title": "보안 사고 발생한 리도, 26만 ETH 이동",
+   "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+   "source": "CryptoSlate",
+   "ago": "13시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "정부 차원의 비트코인 도입에 수반되는 비용 분석",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "ago": "13시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "악재",
+   "title": "토스 해킹 발생... 임직원 개인정보 유출",
+   "url": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "15시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "XRP 강제 소각안 69% 찬성... 과거 발언 재조명",
+   "url": "https://www.blockmedia.co.kr/archives/1184011?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "15시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "바이낸스, 차명 계정 및 KYC 거래 시 영구 차단",
+   "url": "https://www.blockmedia.co.kr/archives/1184004?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "ago": "17시간 전",
+   "group": "crypto"
+  },
+  {
+   "tone": "모호",
+   "title": "디지털 자산 거래 정보 교환으로 과세 투명성 확대",
    "url": "https://www.blockmedia.co.kr/archives/1183999?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "10시간 전",
+   "ago": "17시간 전",
    "group": "crypto"
   },
   {
@@ -213,71 +469,23 @@
    "title": "엔비디아, 내년 HBM 수요 비중 43%로 하락 전망",
    "url": "https://www.blockmedia.co.kr/archives/1183995?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "11시간 전",
+   "ago": "18시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "버리 \"닷컴버블 재현 시 주도주보다 하락주 유리\"",
+   "title": "마이클 버리, 닷컴버블 재현 시 하락주가 유리 주장",
    "url": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "11시간 전",
+   "ago": "18시간 전",
    "group": "crypto"
   },
   {
    "tone": "모호",
-   "title": "부테린 \"초인공지능 위험 줄이려면 AI 속도 조절해야\"",
+   "title": "비탈릭 부테린, 초인공지능 위험 방지 위해 개발 속도 조절 제안",
    "url": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
    "source": "블록미디어",
-   "ago": "12시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "호재",
-   "title": "비트코인 고래, 한 달간 이더리움 19만개 매수·예치",
-   "url": "https://www.blockmedia.co.kr/archives/1183986?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "12시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "모호",
-   "title": "창펑자오 \"비트코인, 업그레이드 멈추면 사라질 것\"",
-   "url": "https://www.blockmedia.co.kr/archives/1183982?utm_source=general&utm_medium=rss",
-   "source": "블록미디어",
-   "ago": "13시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "이라크, 민병대 위협에 최고 수준 경계령 발령",
-   "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-   "source": "Investing 원자재",
-   "ago": "18시간 전",
-   "group": "metal"
-  },
-  {
-   "tone": "모호",
-   "title": "미국 노동자 생산성 증가에도 실질 구매력은 하락",
-   "url": "https://cryptoslate.com/the-american-economy-is-doing-better-than-most-americans/",
-   "source": "CryptoSlate",
    "ago": "19시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "UAE 인사, 트럼프 암호화폐 프로젝트 지분 49% 포기",
-   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-   "source": "The Block",
-   "ago": "21시간 전",
-   "group": "crypto"
-  },
-  {
-   "tone": "악재",
-   "title": "북한 해커, 바이낸스 임원 컴퓨터 해킹 확인",
-   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-   "source": "The Block",
-   "ago": "23시간 전",
    "group": "crypto"
   }
  ],
@@ -285,35 +493,37 @@
   {
    "key": "crypto",
    "title": "Crypto Summary",
-   "date": "2026-12-28 03:50",
+   "date": "2026-12-28 11:09",
    "sections": [
     {
      "h": "비트코인 및 시장 동향",
      "items": [
-      "비트코인 ETF 프리미엄 확대 및 숏 포지션 주요 구간 진입",
-      "비트코인 고래 세력의 한 달간 이더리움 19만 개 매수 포착",
-      "창펑자오, 비트코인의 지속적인 기술 업그레이드 필요성 강조"
+      "비트코인 49K~50K선 등락 및 산타 랠리 진행",
+      "비트코인 ETF 2억 8,200만 달러 유입 반등",
+      "비트코인 채굴 난이도 5.9% 하락세 기록"
      ]
     },
     {
-     "h": "알트코인 주요 이슈",
+     "h": "알트코인 및 온체인 이슈",
      "items": [
-      "XRP 강제 소각안 69% 찬성으로 수급 개선 기대감 고조",
-      "리도 보안 사고 후 26만 ETH 이동에 따른 보상 차질 우려",
-      "카르다노 스테이킹 수수료 7% 인상 제안에 대한 논란 확산"
+      "비트코인 고래의 이더리움 19만 개 매수 및 예치",
+      "스테이블코인 연간 전송액 88.5조 달러 돌파",
+      "XRP 강제 소각 안건 69% 찬성 집계",
+      "카르다노 7% 스테이킹 마진 제안 제출"
      ]
     },
     {
-     "h": "규제 및 보안 강화",
+     "h": "보안, 규제 및 거래소 정책",
      "items": [
-      "내년 디지털자산 거래정보 교환 본격화로 과세 투명성 향상",
-      "북한 해커의 바이낸스 해킹 확인 및 KYC 불법 매매 차단 강화",
-      "예측시장 내부자 거래 논란으로 인한 규제 당국의 조사 확대"
+      "바이낸스, 차명 계정 및 KYC 위반 시 영구 차단",
+      "리도 보안 사고 발생 후 26만 ETH 이동 확인",
+      "디지털 자산 거래 정보 교환을 통한 과세 강화"
      ]
     }
    ],
-   "oneLine": "글로벌 과세 및 보안 규제 강화 속에서 주요 암호화폐의 수급 변화와 프로젝트별 이슈가 이어지고 있습니다.",
+   "oneLine": "비트코인 ETF 반등과 주요 알트코인 호재 속에 온체인 활성도가 지속되나 보안 및 규제 대응의 필요성이 강화되는 모습임.",
    "sources": [
+    "CoinDesk",
     "Cointelegraph",
     "CryptoSlate",
     "Decrypt",
@@ -324,32 +534,67 @@
   {
    "key": "macro",
    "title": "경제 · 거시",
-   "date": "2026-12-28 03:51",
+   "date": "2026-12-28 11:10",
    "sections": [
     {
-     "h": "중동 지정학적 리스크",
+     "h": "원자재 시장 및 지정학적 리스크",
      "items": [
-      "이스라엘 레바논 공습 및 이라크 경계령으로 지정학적 긴장 고조"
+      "미 금리 인상 우려 및 달러 강세 영향으로 금값 하락",
+      "이란의 회담 거부에도 국제유가 90달러선 하향 이탈",
+      "이스라엘의 레바논 공습으로 중동 지정학적 긴장 고조"
      ]
     },
     {
-     "h": "증시 동향 및 투자 심리",
+     "h": "증시 환경 및 주요 경제 지표",
      "items": [
-      "산타랠리 불확실성에 따른 새해 월가의 투자 심리 위축",
-      "증시 폭락 우려 속 투자자의 실질적 위험 요소 점검 필요"
-     ]
-    },
-    {
-     "h": "주요 경제 지표 일정",
-     "items": [
-      "새해 주간 신규 실업수당 청구 등 주요 지표 발표 예정"
+      "산타랠리 지속 여부에 대한 월가의 조기 불안감 확산",
+      "증시 폭락 가능성보다 시장 내부 리스크 요인 주목",
+      "12월 31일 미국 주간 실업수당 청구건수 발표 예정"
      ]
     }
    ],
-   "oneLine": "중동 지정학적 리스크 고조와 산타랠리 불확실성 속에 새해 첫 실업수당 지표 발표에 관심이 집중됨.",
+   "oneLine": "금리 우려와 지정학적 긴장 속에 원자재 약세와 증시 경계감이 이어지는 흐름임.",
    "sources": [
     "Investing 원자재",
     "MarketWatch"
+   ]
+  },
+  {
+   "key": "semi",
+   "title": "반도체 · 산업",
+   "date": "2026-12-28 11:11",
+   "sections": [
+    {
+     "h": "AI · 반도체 산업 동향",
+     "items": [
+      "SK하이닉스, 8단 HBM4E 조기 양산 추진",
+      "엔비디아, AI 모델 및 하드웨어 임대 사업 추진",
+      "텐센트, 2028년까지 엔플레임 AI 반도체 수급 추진",
+      "태성, JWMT향 유리기판 TGV 에칭기 공급"
+     ]
+    },
+    {
+     "h": "전방 산업 AI 도입 및 신기술",
+     "items": [
+      "삼성디스플레이, 화질·속도 개선 QD-OLED 공개",
+      "한화시스템, 육·해·공 전술통신기술 개발",
+      "GS그룹 및 에쓰오일, AI 기반 디지털 전환 추진",
+      "농협은행, 6200억 규모 차세대 시스템 성능검증 진입"
+     ]
+    },
+    {
+     "h": "지정학적 리스크 및 보안 이슈",
+     "items": [
+      "트럼프, 미 칩 규제가 대만 침공 유발 가능성 경고",
+      "삼성전자, 반도체 협력사 해킹 여파로 개인정보 유출"
+     ]
+    }
+   ],
+   "oneLine": "SK하이닉스의 HBM4E 조기 양산과 산업 전반의 AI 도입 가속화 속에서 반도체 지정학 및 보안 리스크가 함께 부각됨.",
+   "sources": [
+    "Tom's Hardware",
+    "더일렉",
+    "전자신문"
    ]
   }
  ]
